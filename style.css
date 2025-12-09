@@ -1,0 +1,48 @@
+.kutu1 {
+ width: 25vw;
+ padding: 40px;
+ 
+height: 430px;
+background-color:rgb(78, 15, 19);
+border: 5px outset black;
+}
+h1, h2, h3, h4, h5, h6{
+text-align: center;
+color: black;
+}
+p{
+    color: #838282;
+}
+.kutu2 {
+ width: 25vw;
+ padding: 40px;
+height: 430px;
+background-color:rgb(78, 15, 19);
+border: 5px outset black;
+}
+
+.kutu-sarmalayici{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.insta {
+    display: block;          /* Şerit görünümü için */
+    background: rgb(78, 15, 19);
+    color: rgb(19, 18, 18);
+    padding: 20px;           /* Yükseklik ayarı */
+    text-align: center;      /* Yazıyı ortalar */
+    margin-top: 30px;        /* Üstten boşluk */
+border: 5px outset black;
+margin-right: 50px;
+margin-left: 20px;
+text-decoration: none;
+font-size: large;
+font-weight: bold;
+}
+
+.insta:hover {
+    background: #3f3f3f;
+}
